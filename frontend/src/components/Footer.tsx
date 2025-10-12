@@ -14,8 +14,8 @@ const Footer = () => {
                 alt="Keanduque Logo"
                 className="h-7 w-auto"
               />
-              <span className="text-md font-bold uppercase">
-                GeoProject Systems
+              <span className="text-md font-bold capitalize">
+                GeoProject SYSTEMS
               </span>
             </div>
             <p className="text-sm text-muted-foreground">

@@ -29,8 +29,8 @@ const Navigation = () => {
               alt="Keanduque Logo"
               className="h-10 w-auto"
             />
-            <span className="text-lg font-bold text-foreground uppercase">
-              GeoProject Systems
+            <span className="text-lg font-bold text-foreground capitalize">
+              GeoProject SYSTEMS
             </span>
           </Link>
 
