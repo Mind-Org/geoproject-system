@@ -10,4 +10,9 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  base: "/", // Explicitly set for clarity
+  build: {
+    outDir: "dist",
+    sourcemap: true, // Add this
+  },
 });
