@@ -52,7 +52,12 @@ const Navigation = () => {
           {/* CTA Button */}
           <div className="hidden md:block">
             <Button variant="hero" asChild>
-              <Link to="/demo">See Demo</Link>
+              <Link
+                to="https://terravio-frontend.onrender.com/"
+                target="_blank"
+              >
+                See Demo
+              </Link>
             </Button>
           </div>
 
