@@ -7,14 +7,16 @@ const Footer = () => {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
-          <div className="space-y-4">
-            <div className="flex items-center space-x-2">
+          <div className="space-y-1">
+            <div className="flex items-center space-x-1">
               <img
                 src="/geoproject_logo1.png"
                 alt="Keanduque Logo"
-                className="h-10 w-auto"
+                className="h-7 w-auto"
               />
-              <span className="text-lg font-bold">GeoProject Systems</span>
+              <span className="text-md font-bold uppercase">
+                GeoProject Systems
+              </span>
             </div>
             <p className="text-sm text-muted-foreground">
               Spatial Intelligence for Smarter Infrastructure
